@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Alpha-Recovery-1.1.1-main", "..\..\..\Downloads\Alpha-Recovery-1.1.1-main\", "{18DB42A8-B013-2E4E-47A0-F89CF454D9F1}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_61116"
+		Debug.AspNetCompiler.PhysicalPath = "..\..\..\Downloads\Alpha-Recovery-1.1.1-main\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_61116\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_61116"
+		Release.AspNetCompiler.PhysicalPath = "..\..\..\Downloads\Alpha-Recovery-1.1.1-main\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_61116\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "61116"
+		SlnRelativePath = "..\..\..\Downloads\Alpha-Recovery-1.1.1-main\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{18DB42A8-B013-2E4E-47A0-F89CF454D9F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18DB42A8-B013-2E4E-47A0-F89CF454D9F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BE7950B4-F173-48B9-924F-5E5B11FBBAB0}
+	EndGlobalSection
+EndGlobal
